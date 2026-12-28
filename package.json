@@ -1,6 +1,6 @@
 {
   "name": "upi-deeplink",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build and parse upi://pay URIs, render UPI QR codes, and open UPI apps from React Native and the web.",
   "license": "MIT",
   "type": "module",
