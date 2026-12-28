@@ -60,7 +60,8 @@
   "scripts": {
     "build": "tsup",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
     "@types/qrcode": "^1.5.5",
@@ -87,5 +88,14 @@
     "react-native": {
       "optional": true
     }
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajroshan6/upi-deeplink.git"
+  },
+  "homepage": "https://github.com/neerajroshan6/upi-deeplink#readme",
+  "bugs": {
+    "url": "https://github.com/neerajroshan6/upi-deeplink/issues"
+  },
+  "author": "neerajroshan6"
 }
