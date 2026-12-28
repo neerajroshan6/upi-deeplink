@@ -1,5 +1,7 @@
 # upi-deeplink
 
+[![npm](https://img.shields.io/npm/v/upi-deeplink)](https://www.npmjs.com/package/upi-deeplink) [![license](https://img.shields.io/npm/l/upi-deeplink)](https://github.com/neerajroshan6/upi-deeplink/blob/main/LICENSE) [![node](https://img.shields.io/node/v/upi-deeplink)](https://www.npmjs.com/package/upi-deeplink) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fupi--deeplink-181717?logo=github)](https://github.com/neerajroshan6/upi-deeplink)
+
 Builds and parses `upi://pay` URIs, renders UPI QR codes, and opens UPI apps from React Native and the browser.
 
 ```sh
