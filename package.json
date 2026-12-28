@@ -61,9 +61,13 @@
     "build": "tsup",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "changeset": "changeset",
+    "version-packages": "changeset version && npm install --package-lock-only --no-audit --no-fund",
+    "release": "changeset publish"
   },
   "devDependencies": {
+    "@changesets/cli": "2.29.4",
     "@types/qrcode": "^1.5.5",
     "tsup": "^8.0.0",
     "typescript": "^5.4.0",
@@ -97,5 +101,8 @@
   "bugs": {
     "url": "https://github.com/neerajroshan6/upi-deeplink/issues"
   },
-  "author": "neerajroshan6"
+  "author": "neerajroshan6",
+  "overrides": {
+    "human-id": "4.1.3"
+  }
 }

@@ -81,6 +81,14 @@ A deep link or QR code is an unsigned request that the payer's app can edit, inc
 
 Direct payee VPAs (P2P) and P2M collection without a registered merchant arrangement have NPCI and bank limits. Check your PSP agreement before using this for merchant payments.
 
+## Releasing
+
+Releases run from GitHub Actions with [changesets](https://github.com/changesets/changesets) and npm trusted publishing. Nobody publishes from a laptop, and there is no npm token in the repo.
+
+1. With your change, run `npx changeset`, pick patch, minor or major, describe the change, and commit the generated file.
+2. On push to `main`, the Release workflow opens or updates a "chore: version packages" PR with the version bump and CHANGELOG entry.
+3. Merging that PR publishes to npm with provenance and creates a GitHub release.
+
 ## License
 
 MIT
